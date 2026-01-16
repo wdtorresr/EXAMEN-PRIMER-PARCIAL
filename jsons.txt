@@ -1,0 +1,20 @@
+http://localhost:8080/api/proveedor
+
+{
+  "ruc": "1790012345001",
+  "razonSocial": "Proveedor Embutidos Andes",
+  "telefono": "0991234567",
+  "email": "proveedor@andes.com",
+  "aprobado": true,
+  "estado": true
+}
+
+http://localhost:8080/api/insumo
+
+{
+  "codigo": "INS-001",
+  "nombre": "Carne de cerdo",
+  "unidadMedida": "kg",
+  "costoReferencial": 3.50,
+  "estado": true
+}
